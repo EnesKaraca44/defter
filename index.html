@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>♥</title>
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>♥</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section id="kilit" class="kilit" hidden>
+    <div class="kilit-kart">
+      <div class="kilit-kalp">♥</div>
+      <p class="kilit-soru" id="kilit-soru"></p>
+      <div class="kilit-secenekler" id="kilit-secenekler"></div>
+      <p class="kilit-hata" id="kilit-hata" hidden></p>
+    </div>
+  </section>
+
+  <main id="defter" hidden>
+    <header class="kapak">
+      <p class="kapak-ust" id="kapak-isimler"></p>
+      <h1 id="kapak-baslik"></h1>
+      <p class="kapak-tarih" id="kapak-tarih"></p>
+      <div class="sayac">
+        <div><span id="sayac-gun">0</span><small>gün</small></div>
+        <div><span id="sayac-ani">0</span><small>anı</small></div>
+        <div><span id="sayac-foto">0</span><small>fotoğraf</small></div>
+      </div>
+      <p class="ipucu">Fotoğraflara dokun, büyüsün 🔍<br>Büyükken yana kaydırarak gezebilirsin</p>
+      <a href="#yil" class="asagi">Defteri aç ↓</a>
+    </header>
+    <section id="yil" class="yil">
+      <h2>Gün gün bir yıl</h2>
+      <p class="aciklama">Her nokta bir gün. Kalpli günlerde bir anımız var, dokun ve git.</p>
+      <div class="yil-izgara" id="yil-izgara"></div>
+    </section>
+    <section class="anilar" id="anilar"></section>
+    <section class="mektup" id="mektup">
+      <div class="mektup-kagit">
+        <p class="mektup-metin" id="mektup-metin"></p>
+        <p class="mektup-imza" id="mektup-imza"></p>
+      </div>
+    </section>
+
+    <footer class="son">♥</footer>
+  </main>
+  <div class="isikkutusu" id="isikkutusu" hidden>
+    <button class="ik-kapat" id="ik-kapat" aria-label="Kapat">×</button>
+    <button class="ik-don" id="ik-don">‹ Geri</button>
+    <button class="ik-ok ik-geri" id="ik-geri" aria-label="Önceki">‹</button>
+    <figure>
+      <img id="ik-resim" alt="">
+      <figcaption id="ik-yazi"></figcaption>
+    </figure>
+    <button class="ik-ok ik-ileri" id="ik-ileri" aria-label="Sonraki">›</button>
+  </div>
+
+  <button class="muzik-dugme" id="muzik-dugme" hidden aria-label="Müzik">♪</button>
+  <audio id="muzik" loop preload="none"></audio>
+
+  <script src="ac.js"></script>
+</body>
+</html>
